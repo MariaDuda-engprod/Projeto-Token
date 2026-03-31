@@ -1,0 +1,20 @@
+.contato-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding:  40px;
+    gap: 20px;
+}
+/* .contato-box{
+    width: 400px;
+    background: rgba (255, 255,255,0.1);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(15px);
+} */
+
+#container-contato{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

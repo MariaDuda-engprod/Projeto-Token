@@ -1,0 +1,40 @@
+.navbar {
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:40px;
+  
+    background: rgba(0, 0, 0, 0.8);
+    padding:  15px 0;
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+  }
+  /*links*/
+  
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    font-size: 16px;
+  }
+  
+  .navbar a::after {
+    content: "";
+    height: 2px;
+    width: 0%;
+    background: #22c55e;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+  }
+  
+  .links a:hover::after {
+    width: 100%;
+  }

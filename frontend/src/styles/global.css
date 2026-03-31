@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Segoe UI, sans-serif;
+  }
+  
+  body {
+    padding-top: 70px; /* espaço para navbar */
+  }
+
+    body{
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      min-height: 100vh;
+      margin-top: -70px;
+    }
+
+  
+  input, textarea {
+    padding: 12px;
+    margin:  8px 0;
+    border: none;
+    border-radius: 6px;
+    width: 320px;
+  }
+  
+  button {
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    background: #22c55e;
+    font-weight:  bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80px;
+    height: 50px;
+  }
+  
+  button:hover {
+    background: #16a34a;
+  }
+  #container-home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+  
+  /* Responsivo */
+  @media (max-width: 500px) {
+    .home-box , .adm-box, .contato-box{
+      width: 90%;
+    }
+  }

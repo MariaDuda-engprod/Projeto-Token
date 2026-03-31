@@ -1,0 +1,32 @@
+.footer {
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    margin: 0;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+  }
+  
+  .footer-links {
+    margin: 15px 0;
+  }
+  
+  .footer-links a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .footer-links a:hover {
+    color: #22c55e;;
+  }
+  
+  .creditos {
+    font-size: 14px;
+    opacity: 0.7;
+  }
